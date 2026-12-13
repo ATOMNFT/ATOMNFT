@@ -32,6 +32,10 @@ Beyond my artistic pursuits, I have a deep interest in creating, tinkering, codi
 <summary><h2>⚡️ Git Stats</h2></summary>
 <div align="center" >
 <a  href="https://github.com/ATOMNFT">
+<br>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=ATOMNFT&theme=merko)](https://git.io/streak-stats)
+
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ATOMNFT&theme=aura_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ATOMNFT&theme=aura_dark)
